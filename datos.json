@@ -34,5 +34,11 @@
     "tipo": "gasto",
     "monto": 100,
     "nota": "Enviado a la sra angelica"
+  },
+  {
+    "fecha": "2026-12-24T20:20:31.019Z",
+    "tipo": "gasto",
+    "monto": 10,
+    "nota": "Enviado a melena"
   }
 ]
