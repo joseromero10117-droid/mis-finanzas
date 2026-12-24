@@ -4,5 +4,11 @@
     "tipo": "ingreso",
     "monto": 90,
     "nota": "joalang deposito"
+  },
+  {
+    "fecha": "2026-12-24T15:17:05.612Z",
+    "tipo": "gasto",
+    "monto": 90,
+    "nota": "envio a sra angelica"
   }
 ]
