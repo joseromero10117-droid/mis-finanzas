@@ -16,5 +16,11 @@
     "tipo": "ingreso",
     "monto": 100,
     "nota": "Ingreso joalang"
+  },
+  {
+    "fecha": "2026-12-24T17:26:40.609Z",
+    "tipo": "gasto",
+    "monto": 100,
+    "nota": "Enviado a la sra angelica"
   }
 ]
