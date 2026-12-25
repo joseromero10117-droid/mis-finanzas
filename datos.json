@@ -40,5 +40,11 @@
     "tipo": "gasto",
     "monto": 10,
     "nota": "Enviado a melena"
+  },
+  {
+    "fecha": "2026-12-25T20:13:24.102Z",
+    "tipo": "gasto",
+    "monto": 3,
+    "nota": "Enviado a melena"
   }
 ]
